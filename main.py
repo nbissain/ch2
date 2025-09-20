@@ -7,5 +7,15 @@ N/A
 Returns
 None
 """
+def greeting(user):
+    """
+   Greets the user with Hello World 
+   Args:
+        user: string
 
-print("Hello World!")
+   Returns
+        N/A
+        
+     """
+    print(f"{user}, Hello World")
+greeting("Obama")
